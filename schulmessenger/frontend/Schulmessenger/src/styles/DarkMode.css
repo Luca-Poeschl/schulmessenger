@@ -1,0 +1,761 @@
+html[data-theme="dark"] {
+    color-scheme: dark;
+}
+
+html[data-theme="dark"],
+html[data-theme="dark"] body {
+    background-color: #020617;
+    color: #f1f5f9;
+}
+
+html[data-theme="dark"] .adminPageArea,
+html[data-theme="dark"] .chatList,
+html[data-theme="dark"] .archivedChatList,
+html[data-theme="dark"] .messageList,
+html[data-theme="dark"] .chatArchivedBanner span,
+html[data-theme="dark"] .filePreviewList,
+html[data-theme="dark"] .chatInfoDescription,
+html[data-theme="dark"] .chatInfoMemberList,
+html[data-theme="dark"] .chatMembersList,
+html[data-theme="dark"] .confirmUserList {
+    scrollbar-color: #475569 transparent;
+}
+
+html[data-theme="dark"] .adminPageArea::-webkit-scrollbar-thumb,
+html[data-theme="dark"] .chatList::-webkit-scrollbar-thumb,
+html[data-theme="dark"] .archivedChatList::-webkit-scrollbar-thumb,
+html[data-theme="dark"] .messageList::-webkit-scrollbar-thumb,
+html[data-theme="dark"] .chatArchivedBanner span::-webkit-scrollbar-thumb,
+html[data-theme="dark"] .filePreviewList::-webkit-scrollbar-thumb,
+html[data-theme="dark"] .chatInfoDescription::-webkit-scrollbar-thumb,
+html[data-theme="dark"] .chatInfoMemberList::-webkit-scrollbar-thumb,
+html[data-theme="dark"] .chatMembersList::-webkit-scrollbar-thumb,
+html[data-theme="dark"] .confirmUserList::-webkit-scrollbar-thumb {
+    background-color: #475569;
+}
+
+html[data-theme="dark"] .headerWrapper {
+    background-color: #0f172a;
+    border-bottom: 1px solid #1e293b;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+html[data-theme="dark"] .headerLogoWrapper {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+html[data-theme="dark"] .headerLogo {
+    filter: brightness(1.75) drop-shadow(0 0 2px rgba(147, 197, 253, 0.45));
+}
+
+html[data-theme="dark"] .themeToggleButton {
+    color: #fbbf24;
+    border-color: rgba(251, 191, 36, 0.35);
+    background-color: rgba(251, 191, 36, 0.1);
+}
+
+html[data-theme="dark"] .themeToggleButton:hover {
+    color: #fde047;
+    background-color: rgba(251, 191, 36, 0.18);
+    border-color: rgba(253, 224, 71, 0.55);
+}
+
+html[data-theme="dark"] .loginLayout {
+    background-color: #0f172a;
+    border-color: #1e293b;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+html[data-theme="dark"] .loginTitle {
+    color: #f1f5f9;
+}
+
+html[data-theme="dark"] .loginForm input {
+    background-color: #1e293b;
+    color: #f1f5f9;
+    border-color: #334155;
+}
+
+html[data-theme="dark"] .loginForm input:focus {
+    background-color: #1e293b;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
+}
+
+html[data-theme="dark"] .loginForm input::placeholder {
+    color: #94a3b8;
+}
+
+html[data-theme="dark"] .loginError {
+    background-color: rgba(239, 68, 68, 0.15);
+    color: #fca5a5;
+}
+
+html[data-theme="dark"] .loginError.visible {
+    border-color: rgba(248, 113, 113, 0.4);
+}
+
+html[data-theme="dark"] .chatPageArea {
+    background-color: #020617;
+}
+
+html[data-theme="dark"] .chatSidebarWrapper {
+    background-color: #0f172a;
+    border-color: #1e293b;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+html[data-theme="dark"] .archivedToggleButton {
+    background-color: #1e293b;
+    color: #cbd5e1;
+    border-color: #334155;
+}
+
+html[data-theme="dark"] .archivedToggleButton:hover {
+    background-color: #334155;
+    border-color: #475569;
+    color: #f8fafc;
+}
+
+html[data-theme="dark"] .archivedChatList {
+    background-color: #162033;
+    border-color: #1e293b;
+}
+
+html[data-theme="dark"] .archivedChatList .chatElement:not(.active):not(:hover) {
+    background-color: #1e293b;
+    border-color: #334155;
+}
+
+html[data-theme="dark"] .archivedChatList .chatElement:not(.active):not(:hover) .chatNameArea {
+    color: #94a3b8;
+}
+
+html[data-theme="dark"] .chatElement {
+    background-color: #1e293b;
+    border-color: #273549;
+}
+
+html[data-theme="dark"] .chatElement:hover {
+    background-color: #273549;
+    border-color: #475569;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+html[data-theme="dark"] .chatElement.active {
+    background-color: rgba(37, 99, 235, 0.22);
+    border-color: #3b82f6;
+    box-shadow: 0 2px 10px rgba(37, 99, 235, 0.25);
+}
+
+html[data-theme="dark"] .chatNameArea {
+    color: #f1f5f9;
+}
+
+html[data-theme="dark"] .chatElement.active .chatNameArea {
+    color: #93c5fd;
+}
+
+html[data-theme="dark"] .chatLastMessageSentAtArea {
+    color: #94a3b8;
+}
+
+html[data-theme="dark"] .chatElement.active .chatLastMessageSentAtArea {
+    color: #93c5fd;
+}
+
+html[data-theme="dark"] .chatLastMessageSenderArea,
+html[data-theme="dark"] .chatLastMessageContentArea {
+    color: #94a3b8;
+}
+
+html[data-theme="dark"] .chatElement.active .chatLastMessageSenderArea,
+html[data-theme="dark"] .chatElement.active .chatLastMessageContentArea {
+    color: #bfdbfe;
+}
+
+html[data-theme="dark"] .chatMenuButton {
+    background-color: rgba(15, 23, 42, 0.9);
+    color: #94a3b8;
+    border-color: #334155;
+}
+
+html[data-theme="dark"] .chatMenuButton:hover {
+    background-color: #334155;
+    color: #f8fafc;
+}
+
+html[data-theme="dark"] .chatTopBar {
+    background-color: #1e293b;
+    border-color: #334155;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+}
+
+html[data-theme="dark"] .chatTopBar:hover {
+    background-color: #273549;
+    border-color: #475569;
+}
+
+html[data-theme="dark"] .chatTopBarTitle {
+    color: #f1f5f9;
+}
+
+html[data-theme="dark"] .chatTopBarSubtitle {
+    color: #94a3b8;
+}
+
+html[data-theme="dark"] .chatBackButton {
+    color: #60a5fa;
+}
+
+html[data-theme="dark"] .chatBackButton:hover {
+    background-color: rgba(59, 130, 246, 0.18);
+}
+
+html[data-theme="dark"] .chatInterfaceWrapper {
+    background-color: #0f172a;
+    border-color: #1e293b;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+html[data-theme="dark"] .chatInterfaceWrapper > p {
+    color: #64748b;
+}
+
+html[data-theme="dark"] .messageElement:not(.own):not(.systemMessage) {
+    background-color: #1e293b;
+    color: #f1f5f9;
+    border-color: #334155;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+}
+
+html[data-theme="dark"] .messageSenderName {
+    color: #60a5fa;
+}
+
+html[data-theme="dark"] .messageMenuButton:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+html[data-theme="dark"] .attachmentImageWrapper {
+    background-color: rgba(255, 255, 255, 0.06);
+}
+
+html[data-theme="dark"] .messageElement:not(.own) .attachmentDocumentCard {
+    background-color: rgba(15, 23, 42, 0.55);
+    border-color: #334155;
+    color: #f1f5f9;
+}
+
+html[data-theme="dark"] .messageElement:not(.own) .documentDownloadButton {
+    background-color: #0f172a;
+    border-color: #334155;
+    color: #60a5fa;
+}
+
+html[data-theme="dark"] .messageElement:not(.own) .documentDownloadButton:hover {
+    background-color: #2563eb;
+    color: #ffffff;
+    border-color: #2563eb;
+}
+
+html[data-theme="dark"] .messageElement:not(.own) .messageSentAt {
+    color: #94a3b8;
+}
+
+html[data-theme="dark"] .newDayBanner {
+    background-color: #1e293b;
+    color: #cbd5e1;
+    border: 1px solid #334155;
+}
+
+html[data-theme="dark"] .messageElement.systemMessage {
+    background-color: rgba(148, 163, 184, 0.14);
+    color: #94a3b8;
+}
+
+html[data-theme="dark"] .chatArchivedBanner {
+    background-color: #1e293b;
+    border-color: #334155;
+    color: #cbd5e1;
+}
+
+html[data-theme="dark"] .chatArchivedBanner button {
+    background-color: #0f172a;
+    color: #60a5fa;
+    border-color: rgba(96, 165, 250, 0.35);
+}
+
+html[data-theme="dark"] .chatArchivedBanner button:hover {
+    background-color: #2563eb;
+    color: #ffffff;
+    border-color: #2563eb;
+}
+
+html[data-theme="dark"] .messageInputWrapper {
+    background-color: #1e293b;
+    border-color: #334155;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+html[data-theme="dark"] .messageInputWrapper:focus-within {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
+}
+
+html[data-theme="dark"] .filePreviewList {
+    border-bottom-color: #334155;
+}
+
+html[data-theme="dark"] .filePreviewCard {
+    background-color: #0f172a;
+    border-color: #334155;
+}
+
+html[data-theme="dark"] .filePreviewImage {
+    background-color: #334155;
+}
+
+html[data-theme="dark"] .fileName {
+    color: #f1f5f9;
+}
+
+html[data-theme="dark"] .fileSize {
+    color: #94a3b8;
+}
+
+html[data-theme="dark"] .fileSelectLabel {
+    color: #94a3b8;
+}
+
+html[data-theme="dark"] .fileSelectLabel:hover {
+    background-color: #334155;
+    color: #60a5fa;
+}
+
+html[data-theme="dark"] .messageInputField {
+    color: #f1f5f9;
+}
+
+html[data-theme="dark"] .messageInputField::placeholder {
+    color: #64748b;
+}
+
+html[data-theme="dark"] .messageSendButton:disabled {
+    background: #334155;
+    color: #64748b;
+}
+
+html[data-theme="dark"] .errorMessage {
+    background-color: #450a0a;
+    color: #fca5a5;
+    border-color: rgba(248, 113, 113, 0.45);
+}
+
+html[data-theme="dark"] .chatMenuWrapper,
+html[data-theme="dark"] .messageMenuWrapper {
+    background-color: #1e293b;
+    border-color: #334155;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+html[data-theme="dark"] .chatMenuArchiveButton {
+    color: #e2e8f0;
+}
+
+html[data-theme="dark"] .chatMenuArchiveButton:hover {
+    background-color: #334155;
+    color: #ffffff;
+}
+
+html[data-theme="dark"] .messageMenuDeleteButton {
+    color: #f87171;
+}
+
+html[data-theme="dark"] .messageMenuDeleteButton:hover {
+    background-color: rgba(239, 68, 68, 0.18);
+    color: #fca5a5;
+}
+
+html[data-theme="dark"] .createChatInterfaceBackground,
+html[data-theme="dark"] .chatInfoInterfaceBackground,
+html[data-theme="dark"] .confirmBackground {
+    background-color: rgba(2, 6, 23, 0.78);
+}
+
+html[data-theme="dark"] .createChatInterfaceWrapper,
+html[data-theme="dark"] .chatInfoInterfaceWrapper,
+html[data-theme="dark"] .confirmCard {
+    background-color: #0f172a;
+    border: 1px solid #334155;
+    color: #f1f5f9;
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.55);
+}
+
+html[data-theme="dark"] .createChatInterfaceWrapper h1,
+html[data-theme="dark"] .chatInfoHeaderTitle,
+html[data-theme="dark"] .confirmMessage,
+html[data-theme="dark"] .confirmUserName {
+    color: #f1f5f9;
+}
+
+html[data-theme="dark"] .chatInfoHeaderBar {
+    border-bottom-color: #1e293b;
+}
+
+html[data-theme="dark"] .chatInfoHeaderSubtitle,
+html[data-theme="dark"] .chatInfoYouBadge,
+html[data-theme="dark"] .confirmUserUsername {
+    color: #94a3b8;
+}
+
+html[data-theme="dark"] .chatInfoDescription {
+    background-color: #1e293b;
+    border-color: #334155;
+    color: #cbd5e1;
+}
+
+html[data-theme="dark"] .chatTypeSwitcher,
+html[data-theme="dark"] .groupActionSwitcher {
+    background-color: #1e293b;
+}
+
+html[data-theme="dark"] .pillButton {
+    color: #94a3b8;
+}
+
+html[data-theme="dark"] .pillButton.active {
+    color: #ffffff;
+}
+
+html[data-theme="dark"] .groupchatInputComponent p,
+html[data-theme="dark"] .chatMembersWrapper p {
+    color: #cbd5e1;
+}
+
+html[data-theme="dark"] .createChatInterfaceWrapper input[type="text"],
+html[data-theme="dark"] .createChatInterfaceWrapper textarea,
+html[data-theme="dark"] .chatMembersFilterRow input[type="search"] {
+    background-color: #1e293b;
+    color: #f1f5f9;
+    border-color: #334155;
+}
+
+html[data-theme="dark"] .createChatInterfaceWrapper input[type="text"]::placeholder,
+html[data-theme="dark"] .createChatInterfaceWrapper textarea::placeholder,
+html[data-theme="dark"] .chatMembersFilterRow input[type="search"]::placeholder,
+html[data-theme="dark"] .classSelectFilterInput::placeholder {
+    color: #64748b;
+}
+
+html[data-theme="dark"] .createChatInterfaceWrapper input[type="text"]:focus,
+html[data-theme="dark"] .createChatInterfaceWrapper textarea:focus,
+html[data-theme="dark"] .chatMembersFilterRow input[type="search"]:focus,
+html[data-theme="dark"] .classSelectFilterInput:focus {
+    border-color: #3b82f6;
+}
+
+html[data-theme="dark"] .chatInfoMemberList,
+html[data-theme="dark"] .chatMembersList,
+html[data-theme="dark"] .confirmUserList {
+    background-color: #0b1220;
+    border-color: #334155;
+}
+
+html[data-theme="dark"] .chatInfoMemberListItem,
+html[data-theme="dark"] .confirmUserListItem {
+    background-color: #1e293b;
+    border-color: #334155;
+}
+
+html[data-theme="dark"] .chatInfoMemberListItem:hover,
+html[data-theme="dark"] .chatMembersListItem:hover {
+    background-color: #273549;
+}
+
+html[data-theme="dark"] .chatInfoMemberName {
+    color: #e2e8f0;
+}
+
+html[data-theme="dark"] .chatMembersListItem {
+    color: #e2e8f0;
+    border-bottom-color: #1e293b;
+}
+
+html[data-theme="dark"] .classSelectWrapper .classSelectShowButton {
+    background-color: #1e293b;
+    border-color: #334155;
+    color: #e2e8f0;
+}
+
+html[data-theme="dark"] .classSelectWrapper .classSelectShowButton:hover {
+    border-color: #475569;
+}
+
+html[data-theme="dark"] .classSelectWrapper .classSelectShowButton::after {
+    color: #94a3b8;
+}
+
+html[data-theme="dark"] .classSelectMenu {
+    background-color: #1e293b;
+    border-color: #334155;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.45);
+}
+
+html[data-theme="dark"] .classSelectFilterInput {
+    background-color: #0f172a;
+    border-color: #334155;
+    color: #f1f5f9;
+}
+
+html[data-theme="dark"] .classSelectClassListItem {
+    color: #e2e8f0;
+}
+
+html[data-theme="dark"] .classSelectClassListItem:hover {
+    background-color: #334155;
+}
+
+html[data-theme="dark"] .userClassBadge {
+    background-color: rgba(59, 130, 246, 0.2);
+    color: #93c5fd;
+    border: 1px solid rgba(147, 197, 253, 0.35);
+}
+
+html[data-theme="dark"] .userEmployeeBadge {
+    background-color: rgba(234, 179, 8, 0.2);
+    color: #fde047;
+    border: 1px solid rgba(253, 224, 71, 0.35);
+}
+
+html[data-theme="dark"] .userAdministratorBadge {
+    background-color: rgba(239, 68, 68, 0.2);
+    color: #fca5a5;
+    border: 1px solid rgba(252, 165, 165, 0.35);
+}
+
+html[data-theme="dark"] .adminBadge {
+    background-color: rgba(99, 102, 241, 0.22);
+    color: #a5b4fc;
+    border: 1px solid rgba(165, 180, 252, 0.35);
+}
+
+html[data-theme="dark"] .exitCreateChatInterface,
+html[data-theme="dark"] .returnButton,
+html[data-theme="dark"] .confirmCancelButton {
+    background-color: #1e293b;
+    color: #cbd5e1;
+    border-color: #334155 !important;
+}
+
+html[data-theme="dark"] .exitCreateChatInterface:hover,
+html[data-theme="dark"] .returnButton:hover,
+html[data-theme="dark"] .confirmCancelButton:hover {
+    background-color: #334155;
+    color: #f8fafc;
+}
+
+html[data-theme="dark"] .promoteButton {
+    background-color: #334155;
+    color: #e2e8f0;
+    border-color: #475569 !important;
+}
+
+html[data-theme="dark"] .promoteButton:hover {
+    background-color: #475569;
+    color: #ffffff;
+}
+
+html[data-theme="dark"] .promoteButton:disabled {
+    background-color: #1e293b;
+    color: #64748b;
+    border-color: #334155 !important;
+}
+
+html[data-theme="dark"] .removeMemberButton {
+    color: #f87171;
+}
+
+html[data-theme="dark"] .removeMemberButton:hover {
+    background-color: rgba(239, 68, 68, 0.18);
+}
+
+html[data-theme="dark"] .removeMemberButton:disabled {
+    color: #64748b;
+}
+
+html[data-theme="dark"] .leaveGroupButton {
+    background-color: rgba(225, 29, 72, 0.16);
+    color: #fda4af;
+    border-color: rgba(251, 113, 133, 0.35) !important;
+}
+
+html[data-theme="dark"] .leaveGroupButton:hover {
+    background-color: rgba(225, 29, 72, 0.28);
+}
+
+html[data-theme="dark"] .addUserButton:disabled,
+html[data-theme="dark"] .deleteGroupButton:disabled,
+html[data-theme="dark"] .confirmConfirmButton:disabled {
+    background-color: #334155;
+    color: #64748b;
+    border-color: #334155;
+}
+
+html[data-theme="dark"] .createChatError {
+    background-color: rgba(239, 68, 68, 0.16);
+    color: #fca5a5;
+}
+
+html[data-theme="dark"] .createChatError.visible {
+    border-color: rgba(248, 113, 113, 0.4);
+}
+
+html[data-theme="dark"] .createChatErrorMessage {
+    color: #f87171;
+}
+
+html[data-theme="dark"] .adminPageArea {
+    background-color: #020617;
+}
+
+html[data-theme="dark"] .adminLayout {
+    background-color: #0f172a;
+    border-color: #1e293b;
+    color: #f1f5f9;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+html[data-theme="dark"] .adminHeaderBar {
+    border-bottom-color: #1e293b;
+}
+
+html[data-theme="dark"] .adminTitle,
+html[data-theme="dark"] .adminSectionTitle,
+html[data-theme="dark"] .adminStatValue {
+    color: #f1f5f9;
+}
+
+html[data-theme="dark"] .adminSubtitle,
+html[data-theme="dark"] .adminStatLabel,
+html[data-theme="dark"] .adminStatSubtext {
+    color: #94a3b8;
+}
+
+html[data-theme="dark"] .adminRefreshButton {
+    background-color: #1e293b;
+    color: #e2e8f0;
+    border-color: #334155;
+}
+
+html[data-theme="dark"] .adminRefreshButton:hover:not(:disabled) {
+    background-color: #334155;
+    color: #ffffff;
+}
+
+html[data-theme="dark"] .adminRefreshButton:disabled {
+    background-color: #1e293b;
+    color: #64748b;
+    border-color: #334155;
+}
+
+html[data-theme="dark"] .adminStatCard,
+html[data-theme="dark"] .adminActionCard {
+    background-color: #1e293b;
+    border-color: #334155;
+}
+
+html[data-theme="dark"] .adminStatCard.hasWarning {
+    background-color: rgba(239, 68, 68, 0.14);
+    border-color: rgba(248, 113, 113, 0.45);
+}
+
+html[data-theme="dark"] .adminActionCard h3 {
+    color: #f1f5f9;
+}
+
+html[data-theme="dark"] .adminActionCard p {
+    color: #cbd5e1;
+}
+
+html[data-theme="dark"] .adminActionCard .adminActionInfo {
+    color: #e2e8f0;
+}
+
+html[data-theme="dark"] .adminActionCard .adminActionResult {
+    background-color: #0f172a;
+    color: #cbd5e1;
+}
+
+html[data-theme="dark"] .adminActionCard .adminActionResult.visible {
+    border-color: #334155;
+}
+
+html[data-theme="dark"] .adminDeleteButton:disabled,
+html[data-theme="dark"] .adminPrimaryButton:disabled {
+    background-color: #334155;
+    color: #64748b;
+}
+
+html[data-theme="dark"] .globalErrorBanner {
+    background-color: #450a0a;
+    border-color: #ef4444;
+    color: #fecaca;
+}
+
+html[data-theme="dark"] .globalErrorBanner button {
+    color: #fecaca;
+}
+
+html[data-theme="dark"] .connectionStatusBanner,
+html[data-theme="dark"] .connectionStatusBanner.offline,
+html[data-theme="dark"] .connectionStatusBanner.disconnected,
+html[data-theme="dark"] .connectionStatusBanner:has(.statusContent.offline),
+html[data-theme="dark"] .connectionStatusBanner:has(.statusContent.disconnected) {
+    background-color: #450a0a;
+    border-color: #ef4444;
+    color: #fecaca;
+}
+
+html[data-theme="dark"] .connectionStatusBanner.connected,
+html[data-theme="dark"] .connectionStatusBanner:has(.statusContent.connected) {
+    background-color: #052e16;
+    border-color: #22c55e;
+    color: #bbf7d0;
+}
+
+html[data-theme="dark"] .connectionStatusBanner.reconnecting,
+html[data-theme="dark"] .connectionStatusBanner:has(.statusContent.reconnecting) {
+    background-color: #451a03;
+    border-color: #f59e0b;
+    color: #fde68a;
+}
+
+@media (max-width: 768px) {
+    html[data-theme="dark"] .chatPageArea {
+        background-color: #0f172a;
+    }
+
+    html[data-theme="dark"] .chatSidebarWrapper {
+        background-color: #0f172a;
+    }
+
+    html[data-theme="dark"] .chatInterfaceWrapper {
+        background-color: #0f172a;
+    }
+
+    html[data-theme="dark"] .chatElement {
+        background-color: #1e293b;
+        border-color: #334155;
+    }
+
+    html[data-theme="dark"] .chatArchivedBanner {
+        background-color: #1e293b;
+    }
+
+    html[data-theme="dark"] .adminPageArea {
+        background-color: #0f172a;
+    }
+}

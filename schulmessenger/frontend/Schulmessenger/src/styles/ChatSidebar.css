@@ -1,0 +1,126 @@
+.chatSidebarWrapper {
+    background-color: #ffffff;
+    height: 100%;
+    padding: 16px;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e2e8f0;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.archivedToggleButton {
+    width: 100%;
+    padding: 9px 12px;
+    background-color: #f8fafc;
+    color: #334155;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.archivedToggleButton:hover {
+    background-color: #f1f5f9;
+    border-color: #cbd5e1;
+    color: #0f172a;
+}
+
+.chatList,
+.archivedChatList {
+    list-style: none;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    overflow-y: auto;
+    min-height: 0;
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e1 transparent;
+}
+
+.chatList::-webkit-scrollbar,
+.archivedChatList::-webkit-scrollbar {
+    width: 5px;
+}
+
+.chatList::-webkit-scrollbar-thumb,
+.archivedChatList::-webkit-scrollbar-thumb {
+    background-color: #cbd5e1;
+    border-radius: 9999px;
+}
+
+.chatList::-webkit-scrollbar-track,
+.archivedChatList::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.chatList {
+    padding: 6px 4px 6px 2px;
+    flex: 1;
+}
+
+.archivedChatList {
+    padding: 8px;
+    background-color: #f1f5f9;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    max-height: 40%;
+    flex-shrink: 0;
+    box-sizing: border-box;
+}
+
+.archivedChatList .chatElement:not(.active):not(:hover) {
+    background-color: #f8fafc;
+    border-color: #e2e8f0;
+}
+
+.archivedChatList .chatElement:not(.active):not(:hover) .chatNameArea {
+    color: #475569;
+}
+
+.chatSidebarScrollArea {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-bottom: 44px;
+}
+
+.archivedChatList,
+.chatList {
+    overflow: visible;
+    max-height: none;
+    flex: none;
+}
+
+@media (max-width: 768px) {
+    .chatSidebarWrapper {
+        border-radius: 0;
+        border: none;
+        height: 100%;
+        padding: 12px;
+        gap: 10px;
+        box-shadow: none;
+        background-color: #ffffff;
+    }
+
+    .chatList {
+        padding: 6px 2px;
+        gap: 8px;
+    }
+
+    .archivedChatList {
+        padding: 6px;
+        max-height: 45%;
+    }
+}

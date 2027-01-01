@@ -1,0 +1,472 @@
+.chatInterfaceWrapper {
+    background-color: #ffffff;
+    height: 100%;
+    padding: 16px 20px;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e2e8f0;
+    overflow: hidden;
+    position: relative;
+}
+
+.chatInterfaceWrapper > p {
+    margin: auto;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #94a3b8;
+    text-align: center;
+    user-select: none;
+}
+
+.messageList {
+    list-style: none;
+    padding: 12px 6px 12px 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e1 transparent;
+    opacity: 0;
+    animation: chatFadeIn 0.35s ease-in-out forwards;
+}
+
+@keyframes chatFadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.messageList::-webkit-scrollbar {
+    width: 6px;
+}
+
+.messageList::-webkit-scrollbar-thumb {
+    background-color: #cbd5e1;
+    border-radius: 9999px;
+}
+
+.messageList::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.messageElement {
+    max-width: 72%;
+    min-width: 90px;
+    flex-shrink: 0;
+    height: auto;
+    border-radius: 16px;
+    border-bottom-left-radius: 4px;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    padding: 8px 14px 6px 14px;
+    align-self: flex-start;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    word-break: break-word;
+    position: relative;
+    box-sizing: border-box;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+    border: 1px solid #e2e8f0;
+}
+
+.messageElement.own {
+    align-self: flex-end;
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    color: #ffffff;
+    border-bottom-left-radius: 16px;
+    border-bottom-right-radius: 4px;
+    border: none;
+    box-shadow: 0 2px 6px rgba(37, 99, 235, 0.22);
+}
+
+.messageFirstLineWrapper {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    width: 100%;
+    gap: 8px;
+}
+
+.messageElement.own .messageFirstLineWrapper {
+    justify-content: flex-end;
+}
+
+.messageSenderName {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #2563eb;
+    margin-bottom: 1px;
+}
+
+.messageMenuButton {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 1.1rem;
+    line-height: 1;
+    padding: 2px 5px;
+    border-radius: 6px;
+    color: inherit;
+    margin-left: auto;
+    align-self: flex-start;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.15s ease, background-color 0.15s ease;
+}
+
+.messageElement:hover .messageMenuButton,
+.messageMenuButton:focus,
+.messageMenuButton:active {
+    opacity: 0.8;
+    pointer-events: auto;
+}
+
+.messageMenuButton:hover {
+    opacity: 1;
+    background-color: rgba(0, 0, 0, 0.08);
+}
+
+.messageElement.own .messageMenuButton:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.messageAttachmentsWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 2px;
+    margin-bottom: 2px;
+    width: 100%;
+}
+
+.attachmentImageWrapper {
+    border-radius: 10px;
+    overflow: hidden;
+    width: 280px;
+    aspect-ratio: 1 / 1;
+    cursor: pointer;
+    background-color: rgba(0, 0, 0, 0.04);
+}
+
+.attachmentImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    animation: attachmentFadeIn 0.25s ease-out;
+    transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+@keyframes attachmentFadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.attachmentImage:hover {
+    transform: scale(1.015);
+    filter: brightness(0.96);
+}
+
+.attachmentDocumentCard {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: rgba(0, 0, 0, 0.04);
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    padding: 8px 10px 8px 12px;
+    border-radius: 10px;
+    color: #1e293b;
+    max-width: 320px;
+    box-sizing: border-box;
+}
+
+.messageElement.own .attachmentDocumentCard {
+    background-color: rgba(255, 255, 255, 0.16);
+    border-color: rgba(255, 255, 255, 0.24);
+    color: #ffffff;
+}
+
+.documentIcon {
+    font-size: 1.35rem;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+.documentMeta {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    min-width: 0;
+    flex: 1;
+}
+
+.documentName {
+    font-size: 0.85rem;
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 1.25;
+}
+
+.documentSize {
+    font-size: 0.72rem;
+    opacity: 0.75;
+    margin-top: 2px;
+}
+
+.documentDownloadButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+    margin-left: 4px;
+    border-radius: 8px;
+    border: 1px solid rgba(37, 99, 235, 0.2);
+    background-color: #ffffff;
+    color: #2563eb;
+    font-size: 0.95rem;
+    cursor: pointer;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    transition: background-color 0.15s ease, color 0.15s ease, transform 0.1s ease, box-shadow 0.15s ease;
+}
+
+.documentDownloadButton:hover {
+    background-color: #2563eb;
+    color: #ffffff;
+    border-color: #2563eb;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 5px rgba(37, 99, 235, 0.25);
+}
+
+.documentDownloadButton:active {
+    transform: translateY(0);
+}
+
+.messageElement.own .documentDownloadButton {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.3);
+    color: #ffffff;
+    box-shadow: none;
+}
+
+.messageElement.own .documentDownloadButton:hover {
+    background-color: #ffffff;
+    color: #1d4ed8;
+    border-color: #ffffff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.messageContent {
+    white-space: pre-wrap;
+    word-break: break-word;
+    line-height: 1.45;
+    font-size: 0.92rem;
+    width: 100%;
+}
+
+.messageSentAt {
+    align-self: flex-end;
+    font-size: 0.7rem;
+    font-weight: 500;
+    color: #64748b;
+    margin-top: 2px;
+    letter-spacing: 0.2px;
+}
+
+.messageElement.own .messageSentAt {
+    color: rgba(255, 255, 255, 0.82);
+}
+
+.newDayBanner {
+    flex-shrink: 0;
+    align-self: center;
+    background-color: #e2e8f0;
+    color: #475569;
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 4px 14px;
+    border-radius: 9999px;
+    margin: 8px 0;
+    letter-spacing: 0.2px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.messageElement.systemMessage {
+    flex-shrink: 0;
+    align-self: center;
+    background-color: rgba(148, 163, 184, 0.15);
+    color: #475569;
+    font-size: 0.82rem;
+    font-style: italic;
+    text-align: center;
+    align-items: center;
+    padding: 6px 16px;
+    border-radius: 9999px;
+    max-width: 85%;
+    margin: 4px 0;
+    border: none;
+    box-shadow: none;
+}
+
+.messageElement.systemMessage .messageSenderName,
+.messageElement.systemMessage .messageSentAt {
+    display: none;
+}
+
+.chatFooterArea {
+    --chat-footer-height: 56px;
+    margin-top: 8px;
+    flex-shrink: 0;
+    min-height: var(--chat-footer-height);
+    display: flex;
+    align-items: stretch;
+}
+
+.chatFooterArea > * {
+    flex: 1;
+    min-width: 0;
+}
+
+.chatArchivedBanner {
+    height: var(--chat-footer-height);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 12px;
+    padding: 8px 16px;
+    border-radius: 20px;
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    color: #475569;
+    font-size: 0.88rem;
+    font-weight: 500;
+    line-height: 1.3;
+    text-align: center;
+    box-sizing: border-box;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    overflow: hidden;
+}
+
+.chatArchivedBanner span {
+    flex: 0 1 auto;
+    min-width: 0;
+    max-height: 100%;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e1 transparent;
+}
+
+.chatArchivedBanner span::-webkit-scrollbar {
+    width: 4px;
+}
+
+.chatArchivedBanner span::-webkit-scrollbar-thumb {
+    background-color: #cbd5e1;
+    border-radius: 9999px;
+}
+
+.chatArchivedBanner button {
+    flex-shrink: 0;
+    padding: 6px 14px;
+    border-radius: 8px;
+    border: 1px solid rgba(37, 99, 235, 0.25);
+    background-color: #ffffff;
+    color: #2563eb;
+    font-size: 0.84rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.1s ease, box-shadow 0.15s ease;
+}
+
+.chatArchivedBanner button:hover {
+    background-color: #2563eb;
+    color: #ffffff;
+    border-color: #2563eb;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 5px rgba(37, 99, 235, 0.25);
+}
+
+.chatArchivedBanner button:active {
+    transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+    .chatInterfaceWrapper {
+        height: 100%;
+        padding: 10px 12px;
+        border-radius: 0;
+        border: none;
+        box-shadow: none;
+        background-color: #f8fafc;
+    }
+
+    .messageList {
+        padding: 8px 0;
+        gap: 8px;
+    }
+
+    .messageElement {
+        max-width: 85%;
+        padding: 8px 12px 6px 12px;
+        border-radius: 14px;
+        border-bottom-left-radius: 4px;
+    }
+
+    .messageElement.own {
+        border-bottom-left-radius: 14px;
+        border-bottom-right-radius: 4px;
+    }
+
+    .attachmentImageWrapper,
+    .attachmentDocumentCard {
+        max-width: 100%;
+    }
+
+    .messageMenuButton {
+        opacity: 0.65;
+        pointer-events: auto;
+    }
+
+    .chatFooterArea {
+        --chat-footer-height: 49px;
+    }
+
+    .chatArchivedBanner {
+        background-color: #ffffff;
+        border-radius: 18px;
+        padding: 6px 12px;
+        font-size: 0.78rem;
+        line-height: 1.25;
+        gap: 10px;
+    }
+
+    .chatArchivedBanner button {
+        width: auto;
+        height: 35px;
+        padding: 0 12px;
+        font-size: 0.8rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}

@@ -1,0 +1,257 @@
+.headerWrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1.5rem;
+  background-color: #1e293b;
+  color: #f8fafc;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  flex-shrink: 0;
+  z-index: 50;
+  box-sizing: border-box;
+}
+
+.headerBrand {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-width: 0;
+  flex-shrink: 0;
+}
+
+.headerLogoWrapper {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+}
+
+.headerLogo {
+  width: 112%;
+  height: 112%;
+  object-fit: cover;
+  transform: translate(-2.5%, -1.5%);
+  display: block;
+}
+
+.headerWrapper h4 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.headerWrapper p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #cbd5e1;
+  display: flex;
+  align-items: center;
+}
+
+.userClassBadge {
+  margin-left: 6px;
+  background-color: #e0f2fe;
+  color: #0369a1;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #bae6fd;
+  vertical-align: middle;
+}
+
+.headerWrapper .userClassBadge {
+  background-color: rgba(59, 130, 246, 0.2);
+  color: #93c5fd;
+  border: 1px solid rgba(147, 197, 253, 0.35);
+}
+
+.userEmployeeBadge {
+  margin-left: 6px;
+  background-color: #fef9c3;
+  color: #a16207;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #fde68a;
+  vertical-align: middle;
+}
+
+.headerWrapper .userEmployeeBadge {
+  background-color: rgba(234, 179, 8, 0.2);
+  color: #fde047;
+  border: 1px solid rgba(253, 224, 71, 0.35);
+}
+
+.userAdministratorBadge {
+  margin-left: 6px;
+  background-color: #fee2e2;
+  color: #b91c1c;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #fecaca;
+  vertical-align: middle;
+}
+
+.headerWrapper .userAdministratorBadge {
+  background-color: rgba(239, 68, 68, 0.2);
+  color: #fca5a5;
+  border: 1px solid rgba(252, 165, 165, 0.35);
+}
+
+.pageButtons {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-shrink: 0;
+}
+
+.themeToggleButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border-radius: 6px;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  background-color: rgba(255, 255, 255, 0.06);
+  color: #cbd5e1;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  flex-shrink: 0;
+}
+
+.themeToggleButton:hover {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.14);
+  border-color: rgba(148, 163, 184, 0.45);
+}
+
+.navBtn {
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 0.45rem 0.9rem;
+  border-radius: 6px;
+  color: #94a3b8;
+  background-color: transparent;
+  transition: all 0.2s ease-in-out;
+  white-space: nowrap;
+}
+
+.navBtn:hover {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.navBtn.active {
+  color: #ffffff;
+  background-color: #3b82f6;
+}
+
+.navBtn.disabled {
+  pointer-events: none;
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .headerWrapper {
+    padding: 0.6rem 0.85rem;
+    gap: 0.5rem;
+  }
+
+  .headerBrand {
+    gap: 0.5rem;
+  }
+
+  .headerLogoWrapper {
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+  }
+
+  .headerWrapper h4 {
+    font-size: 1.05rem;
+  }
+
+  .headerWrapper p {
+    display: none;
+  }
+
+  .pageButtons {
+    gap: 0.4rem;
+  }
+
+  .themeToggleButton {
+    width: 30px;
+    height: 30px;
+  }
+
+  .themeToggleButton svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .navBtn {
+    padding: 0.35rem 0.6rem;
+    font-size: 0.82rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .headerWrapper {
+    padding: 0.55rem 0.7rem;
+  }
+
+  .headerBrand {
+    gap: 0.4rem;
+  }
+
+  .headerLogoWrapper {
+    width: 26px;
+    height: 26px;
+  }
+
+  .headerWrapper h4 {
+    font-size: 0.95rem;
+  }
+
+  .pageButtons {
+    gap: 0.35rem;
+  }
+
+  .themeToggleButton {
+    width: 28px;
+    height: 28px;
+  }
+
+  .themeToggleButton svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  .navBtn {
+    padding: 0.3rem 0.52rem;
+    font-size: 0.78rem;
+  }
+}
